@@ -1,0 +1,17 @@
+{
+  "name": "Equal Rights Brand System - August 2026",
+  "colors": {
+    "readablePurple": "#5B2A86",
+    "deepPurple": "#2F1747",
+    "familyBlue": "#22B3FC",
+    "familyPink": "#FF3774",
+    "familyGreen": "#9FC42A",
+    "familyGold": "#FDCD11",
+    "white": "#FFFFFF",
+    "ink": "#26222B"
+  },
+  "type": {
+    "primary": "Arial",
+    "fallback": "Helvetica, sans-serif"
+  }
+}

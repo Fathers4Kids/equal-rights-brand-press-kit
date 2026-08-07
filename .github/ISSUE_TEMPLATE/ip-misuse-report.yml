@@ -1,0 +1,41 @@
+name: Suspected IP misuse
+description: Report confusing, counterfeit, or apparently unauthorized use of an Equal Rights brand asset.
+title: "[IP report]: "
+labels: ["ip-report"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Report in good faith. Do not post sensitive personal information, legal strategy, credentials, or privileged communications.
+  - type: input
+    id: url
+    attributes:
+      label: Public URL or location
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: What you observed
+      description: Describe the mark or asset, seller/publisher/account, and why the use appears unauthorized or confusing.
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: Date observed
+      description: Include time zone if time is relevant.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Public evidence links
+      description: Link to context-preserving screenshots or records without exposing private information.
+  - type: checkboxes
+    id: good_faith
+    attributes:
+      label: Good-faith confirmation
+      options:
+        - label: This report is accurate to the best of my knowledge and is not submitted to harass or mislead.
+          required: true

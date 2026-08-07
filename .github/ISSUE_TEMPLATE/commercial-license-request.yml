@@ -1,0 +1,42 @@
+name: Commercial license request
+description: Request preliminary review for a commercial, promotional, fundraising, or co-branded use.
+title: "[License request]: "
+labels: ["license-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Do not post confidential deal terms, personal data, credentials, or privileged information. Submission is not approval and creates no license.
+  - type: input
+    id: entity
+    attributes:
+      label: Requesting legal entity
+      description: Exact legal name and public website.
+    validations:
+      required: true
+  - type: textarea
+    id: use
+    attributes:
+      label: Proposed use
+      description: Identify the asset, product/service, media, placement, and surrounding context.
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      description: Territory, languages, channels, audience, quantity, start/end dates, and whether exclusivity is requested.
+    validations:
+      required: true
+  - type: textarea
+    id: public_links
+    attributes:
+      label: Public mockups or references
+      description: Provide only non-confidential links. Ask for a private channel for confidential materials.
+  - type: checkboxes
+    id: acknowledgment
+    attributes:
+      label: Acknowledgment
+      options:
+        - label: I understand that this request does not grant permission and use may begin only after a written approval or signed license.
+          required: true

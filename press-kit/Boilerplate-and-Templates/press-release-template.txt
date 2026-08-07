@@ -1,0 +1,25 @@
+FOR IMMEDIATE RELEASE
+
+[APPROVED ORGANIZATION NAME]
+[Concise, newsworthy headline]
+[Optional one-sentence subheadline]
+
+LEWISVILLE, Texas - [Month Day, Year] - [Lead paragraph: who, what, when, where, and why.]
+
+[Second paragraph: family and community relevance, with verified facts.]
+
+[Approved quote from an authorized spokesperson, including full name and title.]
+
+[Supporting paragraph: program details, eligibility, timing, and next step.]
+
+ABOUT [APPROVED ORGANIZATION NAME]
+[Insert an approved boilerplate from approved-boilerplate.txt.]
+
+MEDIA CONTACT
+Phone: (214) 953-2233
+Website: https://www.fathers4kids.com/
+Contact page: https://www.fathers4kids.com/home/contact-us
+
+###
+
+Before release: confirm organization name, spokesperson, quote approval, date, location, services, eligibility, fees, legal status, address, and contact details.

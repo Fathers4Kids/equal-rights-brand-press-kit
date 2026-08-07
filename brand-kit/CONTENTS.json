@@ -1,0 +1,182 @@
+{
+  "package": "EqualRightsBrandKit-Aug2026",
+  "created": "2026-08-07",
+  "fileCount": 35,
+  "files": [
+    {
+      "path": "Brand-Guidelines/Equal-Rights-Brand-Guidelines-Aug2026.docx",
+      "bytes": 2049740,
+      "sha256": "aa96b6e527996b348335b6027595f83a548143fbff68f174785710a6121aa6be"
+    },
+    {
+      "path": "Brand-Guidelines/Equal-Rights-Brand-Guidelines-Aug2026.pdf",
+      "bytes": 521731,
+      "sha256": "8079f00fc978e6fc26541f0bb9b2ffc5db8c833bccb002ae22da1cc16c6d98d1"
+    },
+    {
+      "path": "Colors-and-Type/README.md",
+      "bytes": 388,
+      "sha256": "d9b316f723c4f8a3f61a1d7563a456876b8c8596fbf261ee3625c3284af9b194"
+    },
+    {
+      "path": "Colors-and-Type/brand-colors.css",
+      "bytes": 329,
+      "sha256": "16ea8b047fa135a00d374bbe8eb478d50ea00e19e5501ba34400a80410e6f1a1"
+    },
+    {
+      "path": "Colors-and-Type/brand-tokens.json",
+      "bytes": 380,
+      "sha256": "3918c0c0b0f7072c1f2e7f8e4b188528a76a2b0c3bfde9e80da5d1a7587a1e03"
+    },
+    {
+      "path": "Digital-and-Social/FathersForEqualRights/open-graph-1200x630.png",
+      "bytes": 130306,
+      "sha256": "36809ffb759124492a2e44f52561b518d5b00cffb3b3faa512551e968edce505"
+    },
+    {
+      "path": "Digital-and-Social/FathersForEqualRights/social-portrait-1080x1350.png",
+      "bytes": 326982,
+      "sha256": "2ddb9c707c24cc3f045a13e6496c93da7b6a4f1712b40bce10158bf45a2f71d4"
+    },
+    {
+      "path": "Digital-and-Social/FathersForEqualRights/social-square-1080x1080.png",
+      "bytes": 316296,
+      "sha256": "c19afec3ea820e3eb8aea3f7608cfc389bd6df9601d90879efde9f53ddb9e76c"
+    },
+    {
+      "path": "Digital-and-Social/MothersForEqualRights/open-graph-1200x630.png",
+      "bytes": 114688,
+      "sha256": "ac3001206668fefd71da2d85171575df86f484fcec7932750be4327caed7c0bc"
+    },
+    {
+      "path": "Digital-and-Social/MothersForEqualRights/social-portrait-1080x1350.png",
+      "bytes": 278058,
+      "sha256": "a7de1a90b55b6e2b9c03ff4f48f95c214fe9e84ba01732161f8c1c8f0b33c66f"
+    },
+    {
+      "path": "Digital-and-Social/MothersForEqualRights/social-square-1080x1080.png",
+      "bytes": 272028,
+      "sha256": "da313e3da32ef2a73ec1e8847987b903fb9802a1f908bd3d436099784ef15ac2"
+    },
+    {
+      "path": "Digital-and-Social/ParentsForEqualRights/open-graph-1200x630.png",
+      "bytes": 140723,
+      "sha256": "57b967d74fec5b7be8bfc63f2c4a887d57fdef2c5e36c4c5bfdfbc1b5bd32bb2"
+    },
+    {
+      "path": "Digital-and-Social/ParentsForEqualRights/social-portrait-1080x1350.png",
+      "bytes": 347291,
+      "sha256": "00ceb7be00678249223c3eb176d30b576bd2d03145f355f32ff6dd3046c45a14"
+    },
+    {
+      "path": "Digital-and-Social/ParentsForEqualRights/social-square-1080x1080.png",
+      "bytes": 334986,
+      "sha256": "8bd4aeedd1bce0d647d375a7e93c6e6f5174e70acac776807258502dc506cfd5"
+    },
+    {
+      "path": "Logos/FathersForEqualRights/Transparent/icon-original-1024.png",
+      "bytes": 1432706,
+      "sha256": "a447107c5c7424b8213007a74dbafc78bf5251fcb4e3198ad989478afc3ab3ea"
+    },
+    {
+      "path": "Logos/FathersForEqualRights/Transparent/primary-lockup-2048.png",
+      "bytes": 853845,
+      "sha256": "5291b6d66823606858c25182411fa115a95b028a35445139446c6924a1ab977c"
+    },
+    {
+      "path": "Logos/FathersForEqualRights/White/icon-original-1024.png",
+      "bytes": 258373,
+      "sha256": "66f730e6dcacb2e5cbcafe43e16880c9dc8a2393df86cb91cb3514982b0885d3"
+    },
+    {
+      "path": "Logos/FathersForEqualRights/White/primary-lockup-2048.png",
+      "bytes": 749468,
+      "sha256": "0661487767adbd2efab2c290cd52b46db0f9132b186c1f20c8544f0f0a3e8284"
+    },
+    {
+      "path": "Logos/FathersForEqualRights-BothParentsLogo/Transparent/icon-original-1024.png",
+      "bytes": 1441133,
+      "sha256": "1606ba6c39c63add15d8d16fc80145779bc707a5abb53044bb9a63e6d3786860"
+    },
+    {
+      "path": "Logos/FathersForEqualRights-BothParentsLogo/Transparent/primary-lockup-2048.png",
+      "bytes": 906581,
+      "sha256": "1d1c8ac3d45b38835d5c0bbe3583bc4a494c6403694240af1fec8920f5f887a0"
+    },
+    {
+      "path": "Logos/FathersForEqualRights-BothParentsLogo/White/icon-original-1024.png",
+      "bytes": 275360,
+      "sha256": "ad9a2c465a14bb16b8cb810444430f81f40aee886097b03cfbf518e35befdb8e"
+    },
+    {
+      "path": "Logos/FathersForEqualRights-BothParentsLogo/White/primary-lockup-2048.png",
+      "bytes": 811809,
+      "sha256": "59f29123ecc8c9b89f49bb5b7b4cd07fb8d0cd950ff722fb2b731071677d5806"
+    },
+    {
+      "path": "Logos/MothersForEqualRights/Transparent/icon-original-1024.png",
+      "bytes": 1410831,
+      "sha256": "2e4b2f31a9d163f72106122baba4e62787b95b541531a2e27aebe9b31a97c6e4"
+    },
+    {
+      "path": "Logos/MothersForEqualRights/Transparent/primary-lockup-2048.png",
+      "bytes": 765398,
+      "sha256": "e7679ce81ed21ac45adc65455dd0a179003f805c331d964cf99fc851cf8b2e8f"
+    },
+    {
+      "path": "Logos/MothersForEqualRights/White/icon-original-1024.png",
+      "bytes": 217941,
+      "sha256": "b85165622d2523b42c12603a01a1be6498dccc7ebd3221d594a2fc6e49a2d12f"
+    },
+    {
+      "path": "Logos/MothersForEqualRights/White/primary-lockup-2048.png",
+      "bytes": 699064,
+      "sha256": "bb45f771e6e8f0a9ea19b569d9bc38cc1ac09c3b0ffda9190a6b59f2b3548fa5"
+    },
+    {
+      "path": "Logos/MothersForEqualRights-BothParentsLogo/Transparent/icon-original-1024.png",
+      "bytes": 1441133,
+      "sha256": "1606ba6c39c63add15d8d16fc80145779bc707a5abb53044bb9a63e6d3786860"
+    },
+    {
+      "path": "Logos/MothersForEqualRights-BothParentsLogo/Transparent/primary-lockup-2048.png",
+      "bytes": 911384,
+      "sha256": "53ca572623e95c6c2d0cf0a76e07822835c995ea4c3e4cd536c4c4788dfb4d4c"
+    },
+    {
+      "path": "Logos/MothersForEqualRights-BothParentsLogo/White/icon-original-1024.png",
+      "bytes": 275360,
+      "sha256": "ad9a2c465a14bb16b8cb810444430f81f40aee886097b03cfbf518e35befdb8e"
+    },
+    {
+      "path": "Logos/MothersForEqualRights-BothParentsLogo/White/primary-lockup-2048.png",
+      "bytes": 816731,
+      "sha256": "cac73ffa3f1fa06d631f1186ef8970117e8062deaa72eb2024f283f1292dc781"
+    },
+    {
+      "path": "Logos/ParentsForEqualRights/Transparent/icon-original-1024.png",
+      "bytes": 1441133,
+      "sha256": "1606ba6c39c63add15d8d16fc80145779bc707a5abb53044bb9a63e6d3786860"
+    },
+    {
+      "path": "Logos/ParentsForEqualRights/Transparent/primary-lockup-2048.png",
+      "bytes": 909528,
+      "sha256": "dc7ed59220aa4ddc632ed1c7e18b1e8f96422a8c872bf3e059554f7f4bc37c97"
+    },
+    {
+      "path": "Logos/ParentsForEqualRights/White/icon-original-1024.png",
+      "bytes": 275360,
+      "sha256": "ad9a2c465a14bb16b8cb810444430f81f40aee886097b03cfbf518e35befdb8e"
+    },
+    {
+      "path": "Logos/ParentsForEqualRights/White/primary-lockup-2048.png",
+      "bytes": 814780,
+      "sha256": "9cbdc74b06f3a6447f90e87dcaf947503126a88243ed6dd793256649288bd196"
+    },
+    {
+      "path": "README.md",
+      "bytes": 438,
+      "sha256": "2ab7839b8176643344d5dd8261ad32980af5757e8220d0dfef87fe9fb7c5e149"
+    }
+  ]
+}

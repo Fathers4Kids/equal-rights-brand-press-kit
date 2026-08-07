@@ -1,0 +1,182 @@
+{
+  "package": "EqualRightsPressKit-Aug2026",
+  "created": "2026-08-07",
+  "fileCount": 35,
+  "files": [
+    {
+      "path": "Boilerplate-and-Templates/approved-boilerplate.txt",
+      "bytes": 1032,
+      "sha256": "b1a597457697b46a5e6668b68ae41826fd68e54f71595a54f5a3d9d5190fa496"
+    },
+    {
+      "path": "Boilerplate-and-Templates/press-release-template.txt",
+      "bytes": 848,
+      "sha256": "74849b809fa0234fe3319121d4fa4297e1ba93940e41c9e7df4c8378f54a66d5"
+    },
+    {
+      "path": "Fact-Sheet/Equal-Rights-Media-Fact-Sheet-Aug2026.docx",
+      "bytes": 326055,
+      "sha256": "8af29764a2da5d694641975481e009015668b8b5fb4c4f70db550a21166a2339"
+    },
+    {
+      "path": "Fact-Sheet/Equal-Rights-Media-Fact-Sheet-Aug2026.pdf",
+      "bytes": 141314,
+      "sha256": "40c1f2357a2b528ff2a59796e41ac4b3d4b4a189d7f226f8490a68567f99c59f"
+    },
+    {
+      "path": "Logos/FathersForEqualRights/Transparent/icon-original-1024.png",
+      "bytes": 1432706,
+      "sha256": "a447107c5c7424b8213007a74dbafc78bf5251fcb4e3198ad989478afc3ab3ea"
+    },
+    {
+      "path": "Logos/FathersForEqualRights/Transparent/primary-lockup-2048.png",
+      "bytes": 853845,
+      "sha256": "5291b6d66823606858c25182411fa115a95b028a35445139446c6924a1ab977c"
+    },
+    {
+      "path": "Logos/FathersForEqualRights/White/icon-original-1024.png",
+      "bytes": 258373,
+      "sha256": "66f730e6dcacb2e5cbcafe43e16880c9dc8a2393df86cb91cb3514982b0885d3"
+    },
+    {
+      "path": "Logos/FathersForEqualRights/White/primary-lockup-2048.png",
+      "bytes": 749468,
+      "sha256": "0661487767adbd2efab2c290cd52b46db0f9132b186c1f20c8544f0f0a3e8284"
+    },
+    {
+      "path": "Logos/FathersForEqualRights-BothParentsLogo/Transparent/icon-original-1024.png",
+      "bytes": 1441133,
+      "sha256": "1606ba6c39c63add15d8d16fc80145779bc707a5abb53044bb9a63e6d3786860"
+    },
+    {
+      "path": "Logos/FathersForEqualRights-BothParentsLogo/Transparent/primary-lockup-2048.png",
+      "bytes": 906581,
+      "sha256": "1d1c8ac3d45b38835d5c0bbe3583bc4a494c6403694240af1fec8920f5f887a0"
+    },
+    {
+      "path": "Logos/FathersForEqualRights-BothParentsLogo/White/icon-original-1024.png",
+      "bytes": 275360,
+      "sha256": "ad9a2c465a14bb16b8cb810444430f81f40aee886097b03cfbf518e35befdb8e"
+    },
+    {
+      "path": "Logos/FathersForEqualRights-BothParentsLogo/White/primary-lockup-2048.png",
+      "bytes": 811809,
+      "sha256": "59f29123ecc8c9b89f49bb5b7b4cd07fb8d0cd950ff722fb2b731071677d5806"
+    },
+    {
+      "path": "Logos/MothersForEqualRights/Transparent/icon-original-1024.png",
+      "bytes": 1410831,
+      "sha256": "2e4b2f31a9d163f72106122baba4e62787b95b541531a2e27aebe9b31a97c6e4"
+    },
+    {
+      "path": "Logos/MothersForEqualRights/Transparent/primary-lockup-2048.png",
+      "bytes": 765398,
+      "sha256": "e7679ce81ed21ac45adc65455dd0a179003f805c331d964cf99fc851cf8b2e8f"
+    },
+    {
+      "path": "Logos/MothersForEqualRights/White/icon-original-1024.png",
+      "bytes": 217941,
+      "sha256": "b85165622d2523b42c12603a01a1be6498dccc7ebd3221d594a2fc6e49a2d12f"
+    },
+    {
+      "path": "Logos/MothersForEqualRights/White/primary-lockup-2048.png",
+      "bytes": 699064,
+      "sha256": "bb45f771e6e8f0a9ea19b569d9bc38cc1ac09c3b0ffda9190a6b59f2b3548fa5"
+    },
+    {
+      "path": "Logos/MothersForEqualRights-BothParentsLogo/Transparent/icon-original-1024.png",
+      "bytes": 1441133,
+      "sha256": "1606ba6c39c63add15d8d16fc80145779bc707a5abb53044bb9a63e6d3786860"
+    },
+    {
+      "path": "Logos/MothersForEqualRights-BothParentsLogo/Transparent/primary-lockup-2048.png",
+      "bytes": 911384,
+      "sha256": "53ca572623e95c6c2d0cf0a76e07822835c995ea4c3e4cd536c4c4788dfb4d4c"
+    },
+    {
+      "path": "Logos/MothersForEqualRights-BothParentsLogo/White/icon-original-1024.png",
+      "bytes": 275360,
+      "sha256": "ad9a2c465a14bb16b8cb810444430f81f40aee886097b03cfbf518e35befdb8e"
+    },
+    {
+      "path": "Logos/MothersForEqualRights-BothParentsLogo/White/primary-lockup-2048.png",
+      "bytes": 816731,
+      "sha256": "cac73ffa3f1fa06d631f1186ef8970117e8062deaa72eb2024f283f1292dc781"
+    },
+    {
+      "path": "Logos/ParentsForEqualRights/Transparent/icon-original-1024.png",
+      "bytes": 1441133,
+      "sha256": "1606ba6c39c63add15d8d16fc80145779bc707a5abb53044bb9a63e6d3786860"
+    },
+    {
+      "path": "Logos/ParentsForEqualRights/Transparent/primary-lockup-2048.png",
+      "bytes": 909528,
+      "sha256": "dc7ed59220aa4ddc632ed1c7e18b1e8f96422a8c872bf3e059554f7f4bc37c97"
+    },
+    {
+      "path": "Logos/ParentsForEqualRights/White/icon-original-1024.png",
+      "bytes": 275360,
+      "sha256": "ad9a2c465a14bb16b8cb810444430f81f40aee886097b03cfbf518e35befdb8e"
+    },
+    {
+      "path": "Logos/ParentsForEqualRights/White/primary-lockup-2048.png",
+      "bytes": 814780,
+      "sha256": "9cbdc74b06f3a6447f90e87dcaf947503126a88243ed6dd793256649288bd196"
+    },
+    {
+      "path": "Media-Contact/public-media-contact.txt",
+      "bytes": 450,
+      "sha256": "ea7f250ac5f101245ecf2a7cf0a9f2e265b48e0710a032011a0abc519c0bbf92"
+    },
+    {
+      "path": "Office-Photos/CAPTIONS-AND-USAGE.md",
+      "bytes": 529,
+      "sha256": "7f356a726e5c68911a0aa896a6f1109f20b95edb1411023b7879e5ee506dc8ed"
+    },
+    {
+      "path": "Office-Photos/office-entrance.jpg",
+      "bytes": 345635,
+      "sha256": "3aa9fc270d2d49d2b42f6185d062ea38a0cef7f2755188b0de17274c1cd30c3f"
+    },
+    {
+      "path": "Office-Photos/office-exterior-angle-1.jpg",
+      "bytes": 328503,
+      "sha256": "64c6d163ea28fc61b947049907e86833d29aa50ac74ba7651632e070e908e8c2"
+    },
+    {
+      "path": "Office-Photos/office-exterior-angle-2.jpg",
+      "bytes": 382510,
+      "sha256": "90c4e6ffb320a2db4c6aeae519dbadbdcdbc96dd65defcd53e2b913ff2524265"
+    },
+    {
+      "path": "Office-Photos/office-reception.jpg",
+      "bytes": 223691,
+      "sha256": "7390af7ebb901566e52a4b4c865f0f3a33da4c11252d7eb91160531b6c931525"
+    },
+    {
+      "path": "Office-Photos/office-waiting-area.jpg",
+      "bytes": 192401,
+      "sha256": "dcdcad6e00df7b4eeab640a6a11dd5d1df926af81b5cc662be8aea041f015f01"
+    },
+    {
+      "path": "Press-Book/Equal-Rights-Press-Kit-Aug2026.docx",
+      "bytes": 806947,
+      "sha256": "88aeefc440abeb898614bb7f348675db9ff713caed550f26f94fd224551b20e8"
+    },
+    {
+      "path": "Press-Book/Equal-Rights-Press-Kit-Aug2026.pdf",
+      "bytes": 253914,
+      "sha256": "c15e21d0a321d0eed09279baae6aa75c5a70dd30119ab3a62f993bdbc0fbff6e"
+    },
+    {
+      "path": "README.md",
+      "bytes": 492,
+      "sha256": "a1ecad453d1724c4ac288282b2c0daa0b512c6bf76453e8f0d71f696ba475dbf"
+    },
+    {
+      "path": "SOURCES.md",
+      "bytes": 383,
+      "sha256": "1d6083e692e1366e4d9e64b54e63725073217e5d6f4c6f66c8d5810476388c99"
+    }
+  ]
+}
