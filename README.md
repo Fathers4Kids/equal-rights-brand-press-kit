@@ -1,5 +1,9 @@
 # Equal Rights Brand & Press Kit
 
+<p align="center">
+  <img src="brand-kit/Logos/FathersForEqualRights-BothParentsLogo/Transparent/primary-lockup-2048.png" alt="Fathers for Equal Rights logo featuring both parents" width="720">
+</p>
+
 Official public brand and press resources for **Fathers for Equal Rights**, **Mothers for Equal Rights**, and **Parents for Equal Rights**.
 
 ## What is included
@@ -7,6 +11,7 @@ Official public brand and press resources for **Fathers for Equal Rights**, **Mo
 - `brand-kit/` — approved logos, color and type tokens, digital/social assets, and the brand guide.
 - `press-kit/` — approved logos, media fact sheet, boilerplate, press-release template, public media contact, office photography, and press book.
 - `LEGAL/` — rules for brand, press, and commercial use.
+- [`USAGE-QUICKSTART.md`](USAGE-QUICKSTART.md) — a short decision guide for selecting an asset and requesting permission.
 
 ## Important rights notice
 

@@ -1,0 +1,41 @@
+name: Repository integrity
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: repository-integrity-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    name: Validate public release
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+
+      - name: Verify public scope and file integrity
+        shell: bash
+        run: |
+          set -euo pipefail
+          test ! -d assets
+          test ! -d source-approved
+          shasum -a 256 -c ASSET-SHA256SUMS.txt
+
+      - name: Validate JSON files
+        shell: bash
+        run: |
+          set -euo pipefail
+          find . -path './.git' -prune -o -name '*.json' -type f -print0 \
+            | xargs -0 -r -n1 jq empty
