@@ -6,7 +6,7 @@ This guide makes the public kit easier to use. It does not replace the legal ter
 
 | Your purpose | Start here | Permission status |
 |---|---|---|
-| Bona fide news or editorial reporting | `press-kit/` and `LEGAL/PRESS-MEDIA-LICENSE.md` | Limited permission may apply if every condition is followed |
+| Bona fide news or editorial reporting | `press-kit/` and `LEGAL/PRESS-MEDIA-LICENSE.md`; optional **Brand or press use notice** | Limited permission may apply if every condition is followed |
 | Internal mockup for permission review | `brand-kit/` and `LEGAL/BRAND-ASSET-LICENSE.md` | Internal review only; no public launch |
 | Advertising, fundraising, sponsorship, merchandise, app, event, film, TV, platform, partnership, or co-brand | `LEGAL/COMMERCIAL-LICENSING.md` | Written approval or a signed license is required before use |
 | Reporting suspected counterfeit or confusing use | GitHub **Suspected IP misuse** issue form | Reporting only; do not send notices on the organization’s behalf |
@@ -34,3 +34,5 @@ Reconfirm time-sensitive facts before publication. Public access does not make a
 ## 5. Request permission
 
 Open the **Commercial license request** issue form with non-confidential information. Submission is not approval. Request a private channel before sharing confidential mockups, financial terms, personal information, or privileged material.
+
+For a qualifying editorial, research, educational, or community use, the optional **Brand or press use notice** records the GitHub account, organization or publication, asset version, and declared use in a public issue. It does not create or expand a license.

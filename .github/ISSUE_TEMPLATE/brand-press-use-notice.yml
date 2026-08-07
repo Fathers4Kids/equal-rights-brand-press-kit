@@ -1,0 +1,74 @@
+name: Brand or press use notice
+description: Voluntarily identify a bona fide editorial, educational, research, or community use of an approved public asset.
+title: "[Use notice]: "
+labels: ["use-notice"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This optional notice creates a public GitHub record associated with your GitHub account. Do not post personal contact information, confidential material, unpublished mockups, credentials, or privileged communications.
+
+        A notice does not grant permission or create a license. Commercial, advertising, fundraising, merchandise, event-branding, app, film, television, streaming, sponsorship, or co-branded use requires the separate **Commercial license request** form and written approval before use.
+  - type: dropdown
+    id: package
+    attributes:
+      label: Package or asset
+      options:
+        - Brand kit package
+        - Press kit package
+        - Individual approved logo
+        - Individual approved photograph
+        - Fact sheet, boilerplate, or template
+        - Other approved public asset
+    validations:
+      required: true
+  - type: input
+    id: release
+    attributes:
+      label: Release or asset version
+      description: For example, v2026.08 and the exact filename used.
+    validations:
+      required: true
+  - type: input
+    id: organization
+    attributes:
+      label: Publication or organization
+      description: Use a public professional or organizational name; independent journalists may say Independent journalist.
+    validations:
+      required: true
+  - type: input
+    id: public_reference
+    attributes:
+      label: Public reference
+      description: Optional public website, professional profile, article, program, or project URL. Do not provide private contact details.
+  - type: dropdown
+    id: purpose
+    attributes:
+      label: Purpose
+      options:
+        - Bona fide news or editorial reporting
+        - Documentary research
+        - Academic or educational reference
+        - Nonprofit or community informational use
+        - Internal permission-review mockup
+        - Other noncommercial use
+    validations:
+      required: true
+  - type: textarea
+    id: use
+    attributes:
+      label: Intended or published use
+      description: Identify the asset, context, channels, territory, language, and publication date. Provide only information suitable for a public record.
+    validations:
+      required: true
+  - type: checkboxes
+    id: acknowledgment
+    attributes:
+      label: Public-record and permission acknowledgment
+      options:
+        - label: I understand that this issue and my GitHub username are public and that I must not post personal or confidential information.
+          required: true
+        - label: I understand that this notice does not grant permission, approval, endorsement, or a license and that all applicable repository terms still control.
+          required: true
+        - label: I confirm this is not a commercial, advertising, fundraising, merchandise, sponsorship, event-branding, app, film, television, streaming, or co-branded use requiring written approval.
+          required: true
