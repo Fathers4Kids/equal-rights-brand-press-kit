@@ -1,0 +1,52 @@
+name: Public IP request triage
+
+on:
+  issues:
+    types:
+      - opened
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: public-ip-request-${{ github.event.issue.number }}
+  cancel-in-progress: false
+
+jobs:
+  triage:
+    name: Acknowledge and route public request
+    if: >-
+      contains(github.event.issue.labels.*.name, 'license-request') ||
+      contains(github.event.issue.labels.*.name, 'ip-report')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Build acknowledgment
+        env:
+          IS_LICENSE_REQUEST: ${{ contains(github.event.issue.labels.*.name, 'license-request') }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [[ "$IS_LICENSE_REQUEST" == 'true' ]]; then
+            text="Your request has been received for preliminary review. Submission does not grant permission or create a license. Do not add confidential deal terms, personal data, privileged material, or unpublished mockups to this public issue. The rights holder will request a private channel if further information is needed."
+          else
+            text="Thank you for the good-faith report. Preserve the original URL, date, full context, and any public evidence. Do not confront the reported party or send notices on the organization's behalf. Do not add private personal information, credentials, privileged material, or restricted evidence to this public issue."
+          fi
+          printf '## Automated acknowledgment\n\n%s\n' "$text" \
+            > "$RUNNER_TEMP/acknowledgment.md"
+
+      - name: Assign and acknowledge
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          REPOSITORY_OWNER: ${{ github.repository_owner }}
+          REPOSITORY: ${{ github.repository }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          gh issue edit "$ISSUE_NUMBER" --repo "$REPOSITORY" \
+            --add-assignee "$REPOSITORY_OWNER" \
+            --add-label triage
+          gh issue comment "$ISSUE_NUMBER" --repo "$REPOSITORY" \
+            --body-file "$RUNNER_TEMP/acknowledgment.md"
