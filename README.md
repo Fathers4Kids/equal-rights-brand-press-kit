@@ -6,6 +6,14 @@
 
 Official public brand and press resources for **Fathers for Equal Rights**, **Mothers for Equal Rights**, and **Parents for Equal Rights**.
 
+## Download official packages
+
+- [Download the approved brand kit ZIP](https://github.com/Fathers4Kids/equal-rights-brand-press-kit/releases/download/v2026.08/EqualRightsBrandKit-Aug2026.zip)
+- [Download the approved press kit ZIP](https://github.com/Fathers4Kids/equal-rights-brand-press-kit/releases/download/v2026.08/EqualRightsPressKit-Aug2026.zip)
+- [Review release notes and asset checksums](https://github.com/Fathers4Kids/equal-rights-brand-press-kit/releases/tag/v2026.08)
+
+These direct release-asset links allow GitHub to maintain an aggregate download count for each package. GitHub does not provide the downloader's identity. A journalist, researcher, educator, or community user may optionally create an attributable public record through the [Brand or press use notice](https://github.com/Fathers4Kids/equal-rights-brand-press-kit/issues/new?template=brand-press-use-notice.yml). Downloading or filing a notice does not grant permission beyond the applicable license terms.
+
 ## What is included
 
 - `brand-kit/` — approved logos, color and type tokens, digital/social assets, and the brand guide.
