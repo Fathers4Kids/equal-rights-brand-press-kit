@@ -27,4 +27,10 @@ Release: August 2026
 
 Facts in the press kit were checked on August 7, 2026. Reconfirm time-sensitive facts before publication.
 
+## Protected release process
+
+New GitHub releases are published only through the **Publish protected brand and press release** workflow from protected `main`. The workflow verifies every public asset, requires the approved 72-file public-manifest checksum from private preflight, and then waits at the `public-release` environment for an explicitly listed reviewer.
+
+Self-approval and administrator bypass are disabled. Public users and unlisted collaborators cannot approve a release. While only one authorized reviewer exists, that reviewer cannot both initiate and approve the same release; add a second trusted internal reviewer before an owner-initiated release is expected to proceed.
+
 Copyright © 2026 Fathers for Equal Rights. All rights reserved.
